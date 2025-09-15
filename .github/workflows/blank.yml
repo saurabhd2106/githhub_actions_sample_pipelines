@@ -1,0 +1,9 @@
+name: Hello World
+on: push   # runs on every push (any branch)
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "Hello, World! 👋"
